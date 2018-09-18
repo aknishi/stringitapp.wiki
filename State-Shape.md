@@ -4,106 +4,120 @@
     users: {
       1: {
         id: 1,
-        username: "aknishi",
         name: "Adrian Kawanishi",
         email: "adrian@example.com",
-        passwordDigest: "hashedpass123",
-        sessionToken: "urlsafe123456",
-        profile_photo: "will_work_on_this_later.jpg",
-        postIds: [1,3],
-        followersIds: [2,3],
-        followingIds: [2,3]
+        phone_number: 555-555-5555
+        address: "555 1st Street, San Francisco, CA 94105"
+        comments: null
+        admin: true,
+        racketIds: []
         },
       2: {
         id: 2,
-        username: "jordan8",
         name: "Jordan B.",
         email: "jordan@example.com",
-        passwordDigest: "hashedpass123",
-        sessionToken: "urlsafe123456",
-        profile_photo: "will_work_on_this_later.jpg",
-        postIds: [2],
-        followersIds: [3]
-        followingIds: [1,3]
-      },
+        phone_number: 555-555-5555
+        address: "555 2nd Street, San Francisco, CA 94101"
+        comments: "great customer"
+        admin: false,
+        racketIds: [1,3,5]
+        },
       3: {
-        id: 3,
-        username: "wonderer",
-        name: "Wonder World",
-        email: "wonderer@example.com",
-        passwordDigest: "hashedpass123",
-        sessionToken: "urlsafe123456",
-        profile_photo: "will_work_on_this_later.jpg",
-        postIds: [],
-        followersIds: [1]
-        followingIds: [1,2]
-      }
+        id: 2,
+        name: "John T.",
+        email: "john@example.com",
+        phone_number: 555-555-5555
+        address: "555 3rd Street, San Francisco, CA 94101"
+        comments: "Always wants orders delivered."
+        admin: false,
+        racketIds: [3,4,8]
+        }
     },
-    posts: {
+
+    orders: {
       1: {
         id: 1,
-        user_id: 1,
-        photo_url: "some_name.jpg",
-        body: "A nice day at the beach",
-        location: "Mission Beach",
-        likes: 10,
-        commentIds: [1,2]
+        order_number: 1809181502,
+        customer_id: 2,
+        status: "Pending",
+        comments: "The Yonex Vcore Pro 100 racket is urgent. The other one is not.",
+        orderLineIds: [1,2]
       },
       2: {
         id: 2,
-        user_id: 2,
-        photo_url: "some_other_name.jpg",
-        body: "Ice cream!!!",
-        location: "Smitten",
-        likes: 30,
-        commentIds: []
-      },
-      3: {
-        id: 3,
-        user_id: 1,
-        photo_url: "some_photo_name.jpg",
-        body: "",
-        location: "",
-        likes: 23,
-        commentIds: [3]
+        order_number: 1809181520,
+        customer_id: 3,
+        status: "Ready",
+        comments: "Needs Racket by October 15",
+        orderLineIds: [3]
       }
     },
-    comments: {
+    orderLines: {
       1: {
         id: 1,
-        author_id: 1,
-        post_id: 1
-        comment_id: nil,
-        body: "Was the water cold?",
-        Likes: 0,
-        replyIds[1]
+        order_id: 1
+        racket_id: 5,
+        main_cord_id: 4,
+        main_tension: 55,
+        cross_cord_id: 2,
+        cross_tension: 50,
       },
       2: {
         id: 2,
-        author_id: 3,
-        post_id: 1
-        comment_id: 1,
-        body: "Didn't go in tbh",
-        Likes: 4,
-        replyIds[]
+        order_id: 1
+        racket_id: 3,
+        main_cord_id: 1,
+        main_tension: 55,
+        cross_cord_id: 1,
+        cross_tension: 60,
       },
       3: {
         id: 3,
-        author_id: 3,
-        post_id: 3
-        comment_id: nil,
-        body: "That looks awesome",
-        Likes: 1,
-        replyIds[]
+        order_id: 2
+        racket_id: 4,
+        main_cord_id: 5,
+        main_tension: 50,
+        cross_cord_id: 5,
+        cross_tension: 55,
       }
     },   
-    ui: {
-      loading: true/false
+    rackets: {
+      3: {
+        id: 3,
+        order_line_id: 2
+        brand: "Yonex",
+        model: "Vcore Pro 100",
+        color: "navy / orange"
+       },
+      4: {
+        id: 4,
+        order_line_id: 3
+        brand: "Wilson",
+        model: "Blade Team 99 Lite"
+        color: "black / yellow"
+      },
+      5: {
+        id: 5,
+        order_line_id: 1
+        brand: "Prince",
+        model: "Phantom Pro 100"
+        color: "black"
+      },
+    },
+    cords: { 
+      1: {
+        id: 3,
+        order_line_id: 2
+        brand: "Wilson",
+        model: "Duo Power Hybrid",
+        gauge: "16G",
+        length: 40,
+        composition: "Poly-Ether",
+        color: "green"
+       },
     },
     errors: {
-      login: ["Incorrect username/password"],
-      NewUser: ["Username and/password cannot be blank"],
-      Post: ["A photo must be uploaded with the post"]
+      session: ["Incorrect username/password"]
     },
     session: { currentUserId: 1 }
 }
