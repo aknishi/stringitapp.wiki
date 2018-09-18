@@ -8,7 +8,7 @@
         email: "adrian@example.com",
         phone_number: 555-555-5555
         address: "555 1st Street, San Francisco, CA 94105"
-        comments: null
+        comment: null
         admin: true,
         racketIds: []
         },
