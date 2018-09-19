@@ -84,21 +84,18 @@
     rackets: {
       3: {
         id: 3,
-        order_line_id: 2
         brand: "Yonex",
         model: "Vcore Pro 100",
         color: "navy / orange"
        },
       4: {
         id: 4,
-        order_line_id: 3
         brand: "Wilson",
         model: "Blade Team 99 Lite"
         color: "black / yellow"
       },
       5: {
         id: 5,
-        order_line_id: 1
         brand: "Prince",
         model: "Phantom Pro 100"
         color: "black"
