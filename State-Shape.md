@@ -117,20 +117,21 @@
         image_url: "https://img...."
        },
     },
-    session: { 
-      currentUserId: 1,
-      admin: true 
-    },
-    errors: {
-      session: ["Incorrect username/password"],
-      order: [],
-      orderLine: [],
-      racket: [],
-      cord: [],
-      user: []
-    },
-    ui: {
-      loading: { loading: true }
-    },
+  },
+  session: { 
+    currentUserId: 1,
+    admin: true 
+  },
+  errors: {
+    session: ["Incorrect username/password"],
+    order: [],
+    orderLine: [],
+    racket: [],
+    cord: [],
+    user: []
+  },
+  ui: {
+    loading: { loading: true }
+  }
 }
 ```
