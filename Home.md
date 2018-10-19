@@ -5,5 +5,5 @@
 * [MVP-List](https://github.com/aknishi/stringitapp/wiki/MVP-List)
 * [Schema](https://github.com/aknishi/stringitapp/wiki/Schema)
 * [Backend Routes](https://github.com/aknishi/stringitapp/wiki/Backend-routes)
-* [Frontend Routes]()
+* [Frontend Routes](https://github.com/aknishi/stringitapp/wiki/Frontend-Routes)
 * [State-Shape]()
