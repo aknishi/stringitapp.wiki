@@ -1,16 +1,16 @@
 ## Users
-|     Column      |  Data-Type  |           Details             |
-| --------------- | ----------- | ----------------------------- |
-| id              | integer     | not null, primary_key, unique |
-| name            | string      | not null, indexed             |
-| email           | string      | not null, unique, indexed     |
-| password_digest | string	| not null                      |
-| session_token	  | string	| not null, unique, indexed     |
-| phone number	  | string	| not null .                    |
-| address	  | string	| not null                      |
-| comment	  | string	| not null                      |
-| admin 	  | boolean	| not null, indexed             |
-| date_created	  | datetime	| not null                      |
+|     Column      |  Data-Type  |             Details               |
+| --------------- | ----------- | ----------------------------------|
+| id              | integer     | not null, primary_key, unique     |
+| name            | string      | not null, indexed                 |
+| email           | string      | not null, unique, indexed         |
+| password_digest | string	| not null                          |
+| session_token	  | string	| not null, unique, indexed         |
+| phone number	  | string	| not null .                        |
+| address	  | string	| not null                          |
+| comment	  | string	| not null                          |
+| admin 	  | boolean	| not null, indexed, default: false |
+| date_created	  | datetime	| not null                          |
 
 * Users have many orders.
 * A user has and belongs to many rackets.
