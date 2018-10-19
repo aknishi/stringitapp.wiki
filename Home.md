@@ -2,7 +2,7 @@
 
 [STRING-IT demo link!](https://stringitapp.herokuapp.com/#/)
 
-* [MVP-List]()
+* [MVP-List](https://github.com/aknishi/stringitapp/wiki/MVP-List)
 * [Schema]()
 * [Backend Routes]()
 * [Frontend Routes]()
