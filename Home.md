@@ -6,4 +6,4 @@
 * [Schema](https://github.com/aknishi/stringitapp/wiki/Schema)
 * [Backend Routes](https://github.com/aknishi/stringitapp/wiki/Backend-routes)
 * [Frontend Routes](https://github.com/aknishi/stringitapp/wiki/Frontend-Routes)
-* [State-Shape]()
+* [State-Shape](https://github.com/aknishi/stringitapp/wiki/State-Shape)
