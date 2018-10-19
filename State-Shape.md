@@ -82,23 +82,26 @@
       }
     },   
     rackets: {
-      3: {
+      1: {
         id: 3,
         brand: "Yonex",
         model: "Vcore Pro 100",
-        color: "navy / orange"
+        color: "navy / orange",
+        image_url: "https://img...."
        },
-      4: {
+      2: {
         id: 4,
         brand: "Wilson",
         model: "Blade Team 99 Lite"
-        color: "black / yellow"
+        color: "black / yellow",
+        image_url: "https://img...."
       },
-      5: {
+      3: {
         id: 5,
         brand: "Prince",
         model: "Phantom Pro 100"
-        color: "black"
+        color: "black",
+        image_url: "https://img...."
       },
     },
     cords: { 
@@ -110,12 +113,24 @@
         gauge: "16G",
         length: 40,
         composition: "Poly-Ether",
-        color: "green"
+        color: "green",
+        image_url: "https://img...."
        },
     },
-    errors: {
-      session: ["Incorrect username/password"]
+    session: { 
+      currentUserId: 1,
+      admin: true 
     },
-    session: { currentUserId: 1 }
+    errors: {
+      session: ["Incorrect username/password"],
+      order: [],
+      orderLine: [],
+      racket: [],
+      cord: [],
+      user: []
+    },
+    ui: {
+      loading: { loading: true }
+    },
 }
 ```
